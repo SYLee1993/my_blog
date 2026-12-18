@@ -1,0 +1,12 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# 로컬 서버 로그 및 임시 파일
+*.log
+*.tmp
+
+# 작업 도구 상태 파일
+.omc/
